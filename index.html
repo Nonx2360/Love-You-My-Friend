@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop The Flex</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="noise-overlay"></div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="NOBODY CARES">NOBODY CARES</h1>
+                <p class="subtitle">We get it. You're in a relationship. <span class="highlight">Congratulations.</span>
+                    Now please, for the love of god, talk about something else.</p>
+                <button id="intervention-btn" class="cta-button">
+                    <div class="btn-content">
+                        <span class="btn-text">I Promise To Stop</span>
+                        <span class="btn-subtext">(We know you won't)</span>
+                    </div>
+                    <div class="btn-bg"></div>
+                </button>
+            </div>
+        </section>
+
+        <section class="stats-container">
+            <div class="card glass">
+                <h3>Time Since Last Mention</h3>
+                <div class="counter" id="time-counter">00:00:00</div>
+                <p class="small-text">It's been 0 seconds. A new record.</p>
+            </div>
+            <div class="card glass warning">
+                <h3>Simp Level</h3>
+                <div class="meter-container">
+                    <div class="meter-fill" id="simp-meter"></div>
+                </div>
+                <p class="status-text" id="simp-status">CRITICAL</p>
+            </div>
+        </section>
+
+        <section class="reality-check">
+            <h2>Things You Could Be Doing Instead</h2>
+            <div class="grid">
+                <div class="grid-item">
+                    <span class="icon">🌱</span>
+                    <h4>Touching Grass</h4>
+                    <p>Go outside. Feel the sun. It's nice.</p>
+                </div>
+                <div class="grid-item">
+                    <span class="icon">💼</span>
+                    <h4>Working</h4>
+                    <p>Remember your job? They miss you.</p>
+                </div>
+                <div class="grid-item">
+                    <span class="icon">🧠</span>
+                    <h4>Having a Personality</h4>
+                    <p>You used to be cool. What happened?</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sent with ❤️ (and annoyance) by your friends.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
